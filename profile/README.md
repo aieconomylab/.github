@@ -18,12 +18,12 @@ We build open-source data and tools that help engineers, founders, and finance t
 |---|---|---|
 | **ai-pricing** | Canonical pricing data for AI models across modalities. JSON-first, npm-published, jsDelivr-mirrored. | 🚧 Private (going public after v0.1 review) |
 | *Calculator* | Interactive cost calculator + scenario modeling at [aieconomylab.com](https://aieconomylab.com). | 🚧 Migrating to new brand |
-| *Cost Efficiency Platform* | Hosted dashboard that compares your real spend vs. optimal cost. | 📅 Planned (2026 H2) |
+| *Cost Efficiency Platform* | Hosted dashboard that compares your real spend vs. optimal cost. | 📅 Planned |
 
 ## Follow along
 
 - 🌐 Website: [aieconomylab.com](https://aieconomylab.com) *(live soon)*
-- 📬 Newsletter: monthly *Token Economy Index* — model price changes, vendor moves, real-cost benchmarks *(launching Q2 2026)*
+- 📬 Newsletter: monthly *Token Economy Index* — model price changes, vendor moves, real-cost benchmarks *(coming soon)*
 - 💬 Issues & ideas: open one on any repo
 
 ## Contribute
